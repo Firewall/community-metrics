@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-02T19:02:37.628Z",
+  "date": "2026-12-02",
+  "repoLabel": "podman-desktop/extension-github",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 0,
+      "total": 1,
+      "merged": 1,
+      "mergeRate": "100.0",
+      "openPRs": []
+    },
+    "issues": {
+      "open": 1,
+      "closed": 1,
+      "total": 2,
+      "closeRate": "50.0",
+      "openIssues": [
+        {
+          "number": 177,
+          "title": "GitHub Account Authentication extension",
+          "author": "apidevlab",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-github/issues/177",
+          "createdAt": "2026-04-27T21:41:11Z"
+        }
+      ]
+    },
+    "social": {
+      "blueskyFollowers": 205,
+      "linkedinFollowers": 1318,
+      "mastodonFollowers": 106
+    },
+    "repository": {
+      "stars": 15,
+      "forks": 8,
+      "watchers": 1
+    }
+  },
+  "topActiveUsers": []
+}
