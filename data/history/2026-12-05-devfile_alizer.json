@@ -1,0 +1,46 @@
+{
+  "timestamp": "2026-12-05T05:06:02.211Z",
+  "date": "2026-12-05",
+  "repoLabel": "devfile/alizer",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 0,
+      "total": 151,
+      "merged": 69,
+      "mergeRate": "45.7",
+      "openPRs": []
+    },
+    "issues": {
+      "open": 0,
+      "closed": 0,
+      "total": 0,
+      "closeRate": 0,
+      "openIssues": []
+    },
+    "repository": {
+      "stars": 10,
+      "forks": 15,
+      "watchers": 7
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "openshift-ci",
+      "prs": 0,
+      "issues": 0,
+      "comments": 18,
+      "total": 18
+    },
+    {
+      "username": "renovate",
+      "prs": 2,
+      "issues": 0,
+      "comments": 0,
+      "total": 6
+    }
+  ]
+}

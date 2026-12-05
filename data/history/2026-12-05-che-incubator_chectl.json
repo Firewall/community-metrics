@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-05T05:06:02.212Z",
+  "date": "2026-12-05",
+  "repoLabel": "che-incubator/chectl",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 1,
+      "total": 569,
+      "merged": 187,
+      "mergeRate": "32.9",
+      "openPRs": [
+        {
+          "number": 3315,
+          "title": "ci: fix Codecov configuration (CRW-13212)",
+          "author": "btjd",
+          "url": "https://github.com/che-incubator/chectl/pull/3315",
+          "createdAt": "2026-12-04T21:01:38Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 0,
+      "closed": 43,
+      "total": 43,
+      "closeRate": "100.0",
+      "openIssues": []
+    },
+    "repository": {
+      "stars": 78,
+      "forks": 70,
+      "watchers": 6
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "openshift-ci",
+      "prs": 0,
+      "issues": 0,
+      "comments": 39,
+      "total": 39
+    },
+    {
+      "username": "btjd",
+      "prs": 1,
+      "issues": 0,
+      "comments": 0,
+      "total": 3
+    }
+  ]
+}
