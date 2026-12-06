@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-12-06T04:44:57.278Z",
+  "date": "2026-12-06",
+  "repoLabel": "podman-desktop/extension-apple-container",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 4,
+      "total": 12,
+      "merged": 6,
+      "mergeRate": "50.0",
+      "openPRs": [
+        {
+          "number": 658,
+          "title": "chore(eslint): remove the deprecated formatting rules and the no-var-requires override",
+          "author": "NopeCharon",
+          "url": "https://github.com/podman-desktop/extension-apple-container/pull/658",
+          "createdAt": "2026-12-04T21:52:08Z"
+        },
+        {
+          "number": 631,
+          "title": "feat(download): verify the checksums of the downloaded socktainer archives",
+          "author": "NopeCharon",
+          "url": "https://github.com/podman-desktop/extension-apple-container/pull/631",
+          "createdAt": "2026-11-19T22:50:00Z"
+        },
+        {
+          "number": 618,
+          "title": "feat: show the installed Apple container version on the provider",
+          "author": "NopeCharon",
+          "url": "https://github.com/podman-desktop/extension-apple-container/pull/618",
+          "createdAt": "2026-11-16T01:57:48Z"
+        },
+        {
+          "number": 609,
+          "title": "feat: start and stop the Apple container system from the Resources page",
+          "author": "NopeCharon",
+          "url": "https://github.com/podman-desktop/extension-apple-container/pull/609",
+          "createdAt": "2026-11-11T13:57:44Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 3,
+      "closed": 4,
+      "total": 7,
+      "closeRate": "57.1",
+      "openIssues": [
+        {
+          "number": 617,
+          "title": "feat: show the installed Apple container version on the Dashboard and Resources page",
+          "author": "NopeCharon",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-apple-container/issues/617",
+          "createdAt": "2026-11-16T01:57:18Z"
+        },
+        {
+          "number": 630,
+          "title": "feat(download): verify the checksums of the downloaded socktainer archives",
+          "author": "NopeCharon",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-apple-container/issues/630",
+          "createdAt": "2026-11-19T22:49:25Z"
+        },
+        {
+          "number": 657,
+          "title": "chore(eslint): remove the deprecated formatting rules and the no-var-requires override",
+          "author": "NopeCharon",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-apple-container/issues/657",
+          "createdAt": "2026-12-04T21:51:04Z"
+        }
+      ]
+    },
+    "social": {
+      "blueskyFollowers": 207,
+      "linkedinFollowers": 1315,
+      "mastodonFollowers": 108
+    },
+    "repository": {
+      "stars": 68,
+      "forks": 10,
+      "watchers": 3
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "NopeCharon",
+      "prs": 8,
+      "issues": 4,
+      "comments": 7,
+      "total": 39
+    },
+    {
+      "username": "codecov-commenter",
+      "prs": 0,
+      "issues": 0,
+      "comments": 21,
+      "total": 21
+    }
+  ]
+}
