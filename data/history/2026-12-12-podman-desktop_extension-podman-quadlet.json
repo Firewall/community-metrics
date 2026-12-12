@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-12-12T12:52:47.345Z",
+  "date": "2026-12-12",
+  "repoLabel": "podman-desktop/extension-podman-quadlet",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 1,
+      "total": 15,
+      "merged": 10,
+      "mergeRate": "66.7",
+      "openPRs": [
+        {
+          "number": 2047,
+          "title": "chore: use @podman-desktop/api-mocks-vitest in shared and podlet-js",
+          "author": "macaron-bot",
+          "url": "https://github.com/podman-desktop/extension-podman-quadlet/pull/2047",
+          "createdAt": "2026-12-11T10:19:12Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 4,
+      "closed": 19,
+      "total": 23,
+      "closeRate": "82.6",
+      "openIssues": [
+        {
+          "number": 759,
+          "title": "bug: QuadletUnitParser may fail silently on [Volume] units and break UI",
+          "author": "joshbrooks",
+          "assignees": [
+            "axel7083"
+          ],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-podman-quadlet/issues/759",
+          "createdAt": "2025-07-18T10:06:49Z"
+        },
+        {
+          "number": 1663,
+          "title": "Remote connection: \"not yet implemented\" error from podman quadlet list is swallowed, extension shows empty \"no quadlet found\" state instead",
+          "author": "Frank-JustStuff-Blog",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-podman-quadlet/issues/1663",
+          "createdAt": "2026-07-23T20:08:25Z"
+        },
+        {
+          "number": 2035,
+          "title": "[Feature Request] Keep search terms when entering and exiting a quadlet",
+          "author": "gitty323",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-podman-quadlet/issues/2035",
+          "createdAt": "2026-12-09T04:07:18Z"
+        },
+        {
+          "number": 2036,
+          "title": "[Bug] Scroll position is reset on every new message",
+          "author": "gitty323",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-podman-quadlet/issues/2036",
+          "createdAt": "2026-12-09T05:47:34Z"
+        }
+      ]
+    },
+    "social": {
+      "blueskyFollowers": 207,
+      "linkedinFollowers": 1314,
+      "mastodonFollowers": 108
+    },
+    "repository": {
+      "stars": 12,
+      "forks": 16,
+      "watchers": 9
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "macaron-bot",
+      "prs": 4,
+      "issues": 0,
+      "comments": 24,
+      "total": 36
+    },
+    {
+      "username": "NopeCharon",
+      "prs": 5,
+      "issues": 0,
+      "comments": 1,
+      "total": 16
+    },
+    {
+      "username": "gitty323",
+      "prs": 0,
+      "issues": 2,
+      "comments": 0,
+      "total": 4
+    },
+    {
+      "username": "podman-desktop-triager",
+      "prs": 0,
+      "issues": 0,
+      "comments": 1,
+      "total": 1
+    }
+  ]
+}
