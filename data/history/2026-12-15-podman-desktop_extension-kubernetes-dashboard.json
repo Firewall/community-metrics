@@ -1,0 +1,73 @@
+{
+  "timestamp": "2026-12-15T17:30:02.511Z",
+  "date": "2026-12-15",
+  "repoLabel": "podman-desktop/extension-kubernetes-dashboard",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 1,
+      "total": 16,
+      "merged": 10,
+      "mergeRate": "62.5",
+      "openPRs": [
+        {
+          "number": 1648,
+          "title": "feat: support custom shell for pod terminal via annotations",
+          "author": "UTSAV-22-DEV",
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648",
+          "createdAt": "2026-12-14T18:12:49Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 2,
+      "closed": 3,
+      "total": 5,
+      "closeRate": "60.0",
+      "openIssues": [
+        {
+          "number": 989,
+          "title": "Port Forwarding causes lots of \"A JavaScript error occurred in the main process\" alerts",
+          "author": "overheadhunter",
+          "assignees": [],
+          "labels": [
+            "domain/kubernetes/reviewed"
+          ],
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/issues/989",
+          "createdAt": "2025-04-10T14:06:08Z"
+        },
+        {
+          "number": 860,
+          "title": "Cannot scale replica set",
+          "author": "adameska",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/issues/860",
+          "createdAt": "2026-04-07T14:16:56Z"
+        }
+      ]
+    },
+    "social": {
+      "blueskyFollowers": 208,
+      "linkedinFollowers": 1316,
+      "mastodonFollowers": 109
+    },
+    "repository": {
+      "stars": 18,
+      "forks": 19,
+      "watchers": 1
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "UTSAV-22-DEV",
+      "prs": 1,
+      "issues": 0,
+      "comments": 5,
+      "total": 8
+    }
+  ]
+}
