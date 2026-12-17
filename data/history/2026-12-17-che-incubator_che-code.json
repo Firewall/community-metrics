@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-17T03:52:01.232Z",
+  "date": "2026-12-17",
+  "repoLabel": "che-incubator/che-code",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 3,
+      "total": 96,
+      "merged": 69,
+      "mergeRate": "71.9",
+      "openPRs": [
+        {
+          "number": 885,
+          "title": "Add storage information to che-resource-monitor",
+          "author": "ericwill",
+          "url": "https://github.com/che-incubator/che-code/pull/885",
+          "createdAt": "2026-12-16T19:08:01Z"
+        },
+        {
+          "number": 817,
+          "title": "feat: skip adding devfile projects when workspace.skipProjectSync is true",
+          "author": "aradhanay621",
+          "url": "https://github.com/che-incubator/che-code/pull/817",
+          "createdAt": "2026-09-30T12:39:12Z"
+        },
+        {
+          "number": 725,
+          "title": "Added ppc64le support",
+          "author": "prabhuk25",
+          "url": "https://github.com/che-incubator/che-code/pull/725",
+          "createdAt": "2026-06-18T15:55:36Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 0,
+      "closed": 0,
+      "total": 0,
+      "closeRate": 0,
+      "openIssues": []
+    },
+    "repository": {
+      "stars": 35,
+      "forks": 51,
+      "watchers": 7
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "ericwill",
+      "prs": 3,
+      "issues": 0,
+      "comments": 0,
+      "total": 9
+    }
+  ]
+}
