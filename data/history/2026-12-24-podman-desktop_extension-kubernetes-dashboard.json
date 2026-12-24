@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-12-24T04:00:28.615Z",
+  "date": "2026-12-24",
+  "repoLabel": "podman-desktop/extension-kubernetes-dashboard",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 0,
+      "total": 17,
+      "merged": 12,
+      "mergeRate": "70.6",
+      "openPRs": []
+    },
+    "issues": {
+      "open": 3,
+      "closed": 3,
+      "total": 6,
+      "closeRate": "50.0",
+      "openIssues": [
+        {
+          "number": 989,
+          "title": "Port Forwarding causes lots of \"A JavaScript error occurred in the main process\" alerts",
+          "author": "overheadhunter",
+          "assignees": [],
+          "labels": [
+            "domain/kubernetes/reviewed"
+          ],
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/issues/989",
+          "createdAt": "2025-04-10T14:06:08Z"
+        },
+        {
+          "number": 860,
+          "title": "Cannot scale replica set",
+          "author": "adameska",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/issues/860",
+          "createdAt": "2026-04-07T14:16:56Z"
+        },
+        {
+          "number": 1654,
+          "title": "Does not respect KUBELOGIN environment variable",
+          "author": "broll",
+          "assignees": [],
+          "labels": [],
+          "url": "https://github.com/podman-desktop/extension-kubernetes-dashboard/issues/1654",
+          "createdAt": "2026-12-15T19:21:07Z"
+        }
+      ]
+    },
+    "social": {
+      "blueskyFollowers": 208,
+      "linkedinFollowers": 1321,
+      "mastodonFollowers": 109
+    },
+    "repository": {
+      "stars": 18,
+      "forks": 19,
+      "watchers": 1
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "UTSAV-22-DEV",
+      "prs": 2,
+      "issues": 0,
+      "comments": 10,
+      "total": 16
+    },
+    {
+      "username": "broll",
+      "prs": 0,
+      "issues": 1,
+      "comments": 0,
+      "total": 2
+    },
+    {
+      "username": "macaron-bot",
+      "prs": 0,
+      "issues": 0,
+      "comments": 1,
+      "total": 1
+    },
+    {
+      "username": "uzairhameed",
+      "prs": 0,
+      "issues": 0,
+      "comments": 1,
+      "total": 1
+    }
+  ]
+}
