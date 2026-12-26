@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-12-26T03:44:56.822Z",
+  "date": "2026-12-26",
+  "repoLabel": "podman-desktop/extension-apple-container",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 0,
+      "total": 12,
+      "merged": 10,
+      "mergeRate": "83.3",
+      "openPRs": []
+    },
+    "issues": {
+      "open": 0,
+      "closed": 7,
+      "total": 7,
+      "closeRate": "100.0",
+      "openIssues": []
+    },
+    "social": {
+      "blueskyFollowers": 208,
+      "linkedinFollowers": 1321,
+      "mastodonFollowers": 109
+    },
+    "repository": {
+      "stars": 68,
+      "forks": 10,
+      "watchers": 3
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "codecov-commenter",
+      "prs": 0,
+      "issues": 0,
+      "comments": 53,
+      "total": 53
+    },
+    {
+      "username": "NopeCharon",
+      "prs": 2,
+      "issues": 1,
+      "comments": 1,
+      "total": 9
+    }
+  ]
+}
