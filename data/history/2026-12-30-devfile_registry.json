@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-30T04:03:25.135Z",
+  "date": "2026-12-30",
+  "repoLabel": "devfile/registry",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 5,
+      "total": 364,
+      "merged": 289,
+      "mergeRate": "79.4",
+      "openPRs": [
+        {
+          "number": 729,
+          "title": "chore: expand Renovate config for devfile/registry",
+          "author": "ysinghc",
+          "url": "https://github.com/devfile/registry/pull/729",
+          "createdAt": "2026-12-29T05:51:11Z"
+        },
+        {
+          "number": 728,
+          "title": "feat(skills): add upgrade-hermes-agent-runtime skill",
+          "author": "princecherry9905",
+          "url": "https://github.com/devfile/registry/pull/728",
+          "createdAt": "2026-12-24T06:16:05Z"
+        },
+        {
+          "number": 727,
+          "title": "feat(skills): add upgrade-ollama-runtime skill",
+          "author": "princecherry9905",
+          "url": "https://github.com/devfile/registry/pull/727",
+          "createdAt": "2026-12-22T07:28:22Z"
+        },
+        {
+          "number": 726,
+          "title": "Rework the Kaoto stack around the Kaoto VS Code extension",
+          "author": "djelinek",
+          "url": "https://github.com/devfile/registry/pull/726",
+          "createdAt": "2026-12-17T22:36:22Z"
+        },
+        {
+          "number": 689,
+          "title": "TEST CHANGE - DO NOT MERGE",
+          "author": "johnmcollier",
+          "url": "https://github.com/devfile/registry/pull/689",
+          "createdAt": "2026-06-26T17:58:50Z"
+        }
+      ]
+    },
+    "issues": {
+      "open": 0,
+      "closed": 0,
+      "total": 0,
+      "closeRate": 0,
+      "openIssues": []
+    },
+    "repository": {
+      "stars": 55,
+      "forks": 97,
+      "watchers": 19
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "openshift-ci",
+      "prs": 0,
+      "issues": 0,
+      "comments": 8,
+      "total": 8
+    },
+    {
+      "username": "princecherry9905",
+      "prs": 2,
+      "issues": 0,
+      "comments": 0,
+      "total": 6
+    },
+    {
+      "username": "ysinghc",
+      "prs": 1,
+      "issues": 0,
+      "comments": 0,
+      "total": 3
+    },
+    {
+      "username": "djelinek",
+      "prs": 1,
+      "issues": 0,
+      "comments": 0,
+      "total": 3
+    }
+  ]
+}
