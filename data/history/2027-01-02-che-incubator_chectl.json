@@ -1,0 +1,53 @@
+{
+  "timestamp": "2027-01-02T04:00:03.072Z",
+  "date": "2027-01-02",
+  "repoLabel": "che-incubator/chectl",
+  "metrics": {
+    "discussions": {
+      "totalUpvotes": 0,
+      "totalComments": 0
+    },
+    "pullRequests": {
+      "open": 0,
+      "total": 569,
+      "merged": 188,
+      "mergeRate": "33.0",
+      "openPRs": []
+    },
+    "issues": {
+      "open": 0,
+      "closed": 43,
+      "total": 43,
+      "closeRate": "100.0",
+      "openIssues": []
+    },
+    "repository": {
+      "stars": 78,
+      "forks": 70,
+      "watchers": 6
+    }
+  },
+  "topActiveUsers": [
+    {
+      "username": "openshift-ci",
+      "prs": 0,
+      "issues": 0,
+      "comments": 47,
+      "total": 47
+    },
+    {
+      "username": "codecov-commenter",
+      "prs": 0,
+      "issues": 0,
+      "comments": 27,
+      "total": 27
+    },
+    {
+      "username": "btjd",
+      "prs": 1,
+      "issues": 0,
+      "comments": 0,
+      "total": 3
+    }
+  ]
+}
